@@ -6,7 +6,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  allowedDevOrigins: ['*'],
+  allowedDevOrigins: process.env.REPLIT_DEV_DOMAIN 
+    ? [process.env.REPLIT_DEV_DOMAIN]
+    : undefined,
 }
 
 export default nextConfig
