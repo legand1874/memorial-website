@@ -1,9 +1,9 @@
 export const PERSON = {
   name: "M. Fethullah Gülen",
-  birthYear: "1941",
+  birthYear: "1938",
   passingYear: "2024",
   tagline: "Islamic Scholar, Educator, and Advocate for Interfaith Dialogue",
-  bio: "M. Fethullah Gülen, known affectionately as Hocaefendi, dedicated his life to education, interfaith harmony, and community service. As an Islamic scholar and preacher, he inspired millions worldwide through his teachings on compassion, tolerance, and the pursuit of knowledge. His vision sparked a global education movement, establishing schools and institutions across six continents that emphasize academic excellence, moral values, and multicultural understanding.",
+  bio: "M. Fethullah Gülen, known affectionately as Hocaefendi, dedicated his life to education, interfaith harmony, and community service. As an Islamic scholar and preacher, he inspired millions worldwide through his teachings on compassion, tolerance, and the pursuit of knowledge. His vision sparked a global education movement, establishing schools and institutions across six continents that emphasize academic excellence, moral values, and multicultural understanding as well as everything else.",
   stats: [
     { label: "Countries Reached", value: "180+" },
     { label: "Educational Institutions", value: "1,000+" },

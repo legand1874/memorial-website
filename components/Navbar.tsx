@@ -9,8 +9,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#legacy", label: "Legacy" },
   { href: "#timeline", label: "Timeline" },
-  { href: "#gallery", label: "Gallery" },
-  { href: "#tributes", label: "Tributes" },
+  { href: "#gallery", label: "Gallery" },                                                              
 ]
 
 export default function Navbar() {
